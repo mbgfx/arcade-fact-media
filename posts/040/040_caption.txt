@@ -1,0 +1,15 @@
+Pitfall! packed 255 jungle screens into a tiny cartridge. 🕹️
+
+David Crane fit Pitfall! into a 4 KB Atari 2600 cartridge. Instead of storing each of its 255 screens, the game generated them from a counter, using fewer than 50 bytes of ROM.
+
+🔎 Bonus: Pitfall Harry had 20 minutes to collect the treasure. The game sold over four million copies on the Atari 2600.
+
+💬 Did you ever collect all the treasure in Pitfall!?
+📩 Send this to a friend who remembers Pitfall!.
+
+🎮 Follow @gamershaven.app for a retro gaming fact every morning.
+
+Gamers Haven #040 · Pitfall! (1982)
+Source: en.wikipedia.org/wiki/Pitfall!
+
+#pitfall #atari2600 #retrogaming #gamingfacts #videogamehistory
